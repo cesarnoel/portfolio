@@ -243,7 +243,6 @@ export const projects = [
     highlights: [
       'Created custom WooCommerce product templates',
       'Updated WooCommerce product pricing and details across catalog',
-      'Implemented custom scripts for Shopify -> WooCommerce data sync',
       'Custom HTML/CSS integration within Elementor page builder'
     ],
     tags: ['WordPress', 'WooCommerce', 'Shopify', 'PHP / MySQL', 'CSS', 'Elementor', 'JavaScript', 'Graphic Design'],
