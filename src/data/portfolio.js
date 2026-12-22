@@ -260,7 +260,6 @@ export const projects = [
       'Custom Elementor Templates to integrate Shopify sections for THC Drinks, Edibles, THC Shots, Vapes, Tinctures catalogues',
       'Designed and built Cruise Crews landing page and Good Vibes/Nice Dreams product pages',
       'Custom HTML/CSS/Liquid integration for product filters, countdown timers, trust badges',
-      'Under construction banner system with product gating logic'
     ],
     tags: ['Shopify', 'Liquid', 'HTML5', 'CSS3', 'JavaScript', 'Graphic Design', 'E-commerce'],
     links: { live: 'https://cheechandchong.com' },
