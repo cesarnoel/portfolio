@@ -175,22 +175,7 @@ export const projects = [
     links: { live: 'http://aib-inc.com' },
     cta: 'View Project',
   },
-  {
-    id: 'easy-math-skills',
-    title: 'Easy Math Skills',
-    kind: 'Client website',
-    image: '/media/projects/screenshot-2.jpg',
-    tagline: 'Custom WordPress website for a math tutoring service, with ongoing maintenance and client training.',
-    highlights: [
-      'Creating and customizing website using WordPress, including themes and responsive design',
-      'Regular updates, troubleshooting, and performance monitoring',
-      'Assisting with content publishing and training clients',
-    ],
-    tags: wordpressTags,
-    links: { live: 'https://www.easymathskills.com/' },
-    cta: 'View Project',
-  },
-  {
+    {
     id: 'twin-ports-dermatology',
     title: 'Twin Ports Dermatology',
     kind: 'Client website',
@@ -248,6 +233,21 @@ export const projects = [
     tags: ['WordPress', 'WooCommerce', 'Shopify', 'PHP / MySQL', 'CSS', 'Elementor', 'JavaScript', 'Graphic Design'],
     links: { live: 'https://getchongcbd.com' },
     cta: 'View Project'
+  },
+  {
+    id: 'easy-math-skills',
+    title: 'Easy Math Skills',
+    kind: 'Client website',
+    image: '/media/projects/screenshot-2.jpg',
+    tagline: 'Custom WordPress website for a math tutoring service, with ongoing maintenance and client training.',
+    highlights: [
+      'Creating and customizing website using WordPress, including themes and responsive design',
+      'Regular updates, troubleshooting, and performance monitoring',
+      'Assisting with content publishing and training clients',
+    ],
+    tags: wordpressTags,
+    links: { live: 'https://www.easymathskills.com/' },
+    cta: 'View Project',
   },
   {
     id: 'cheech-and-chong',
