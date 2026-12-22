@@ -255,7 +255,7 @@ export const projects = [
     title: 'Cheech and Chong',
     kind: 'Client website',
     image: '/media/projects/screenshot-12.png',
-    tagline: 'Shopify theme customization, landing page design, product merchandising',
+    tagline: 'Shopify Integration, landing page design, product management',
     highlights: [
       'Custom Elementor Templates to integrate Shopify sections for THC Drinks, Gummies, THC Shots, Vapes, Tinctures catalogues',
       'Designed and built Cruise Crews landing page and Good Vibes/Nice Dreams product pages',
