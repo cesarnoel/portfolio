@@ -257,7 +257,7 @@ export const projects = [
     image: '/media/projects/screenshot-12.png',
     tagline: 'Shopify theme customization, landing page design, product merchandising',
     highlights: [
-      'Custom Elementor Templates to integrate Shopify sections for THC Drinks, Edibles, THC Shots, Vapes, Tinctures catalogues',
+      'Custom Elementor Templates to integrate Shopify sections for THC Drinks, Gummies, THC Shots, Vapes, Tinctures catalogues',
       'Designed and built Cruise Crews landing page and Good Vibes/Nice Dreams product pages',
       'Custom HTML/CSS/Liquid integration for product filters, countdown timers, trust badges',
     ],
