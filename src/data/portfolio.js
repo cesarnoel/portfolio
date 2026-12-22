@@ -70,7 +70,7 @@ export const codeSnippet = [
 export const stats = [
   { value: 18, suffix: '+', label: 'Years of Full-Stack Development with WordPress Development specialty' },
   { value: 18, suffix: '+', label: 'Years of graphic design experience' },
-  { value: 6, suffix: '+', label: 'Featured development projects' },
+  { value: 10, suffix: '+', label: 'Featured development projects' },
   { value: 10, suffix: '+', label: 'Graphic design pieces in the gallery' },
 ];
 
@@ -256,6 +256,38 @@ export const projects = [
     links: { live: 'https://simple-to-do-cu8c.vercel.app' },
     cta: 'View Demo',
   },
+  {
+    id: 'tommy-chong-cbd',
+    title: "Tommy Chong's CBD",
+    kind: 'Client website',
+    image: '/media/projects/screenshot-11.png',
+    tagline: 'Full-stack WordPress/WooCommerce development with Shopify sync',
+    highlights: [
+      'Created custom WooCommerce product templates',
+      'Updated WooCommerce product pricing and details across catalog',
+      'Implemented custom scripts for Shopify -> WooCommerce data sync',
+      'Custom HTML/CSS integration within Elementor page builder'
+    ],
+    tags: ['WordPress', 'WooCommerce', 'Shopify', 'PHP / MySQL', 'CSS', 'Elementor', 'JavaScript', 'Graphic Design'],
+    links: { live: 'https://getchongcbd.com' },
+    cta: 'View Project'
+  },
+  {
+    id: 'cheech-and-chong',
+    title: 'Cheech and Chong',
+    kind: 'Client website',
+    image: '/media/projects/screenshot-12.png',
+    tagline: 'Shopify theme customization, landing page design, product merchandising',
+    highlights: [
+      'Custom Shopify theme sections for THC Drinks, Edibles, THC Shots, Vapes, Tinctures collections',
+      'Designed and built Cruise Crews landing page and Good Vibes/Nice Dreams product pages',
+      'Custom HTML/CSS/Liquid integration for product filters, countdown timers, trust badges',
+      'Under construction banner system with product gating logic'
+    ],
+    tags: ['Shopify', 'Liquid', 'HTML5', 'CSS3', 'JavaScript', 'Graphic Design', 'E-commerce'],
+    links: { live: 'https://cheechandchong.com' },
+    cta: 'View Project'
+  }
 ];
 
 // Graphic Design Works — content from the companion gallery
