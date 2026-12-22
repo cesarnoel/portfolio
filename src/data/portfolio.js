@@ -70,7 +70,7 @@ export const codeSnippet = [
 export const stats = [
   { value: 18, suffix: '+', label: 'Years of Full-Stack Development with WordPress Development specialty' },
   { value: 18, suffix: '+', label: 'Years of graphic design experience' },
-  { value: 10, suffix: '+', label: 'Featured development projects' },
+  { value: 8, suffix: '+', label: 'Featured development projects' },
   { value: 10, suffix: '+', label: 'Graphic design pieces in the gallery' },
 ];
 
@@ -232,28 +232,6 @@ export const projects = [
     highlights: demoBullets,
     tags: ['Webflow', 'Canva (Images)', 'Demo'],
     links: { live: 'https://sample-application-website.webflow.io/' },
-    cta: 'View Demo',
-  },
-  {
-    id: 'demo-ecommerce',
-    title: 'Demo E-Commerce Site',
-    kind: 'Demo build',
-    image: '/media/projects/screenshot-10.jpg',
-    tagline: 'Demo online store built with WordPress, WooCommerce and Canva imagery.',
-    highlights: demoBullets,
-    tags: ['WordPress', 'WooCommerce', 'Canva (Images)', 'Demo'],
-    links: { live: 'https://dev-wooconmmerce-kadence.pantheonsite.io/' },
-    cta: 'View Demo',
-  },
-  {
-    id: 'simple-todo-app',
-    title: 'My Simple To-Do List App',
-    kind: 'Demo build',
-    image: '/media/projects/todo.png',
-    tagline: 'Simple to-do list application built with React and deployed on Vercel.',
-    highlights: demoBullets,
-    tags: ['React', 'JavaScript', 'Vercel', 'Demo'],
-    links: { live: 'https://simple-to-do-cu8c.vercel.app' },
     cta: 'View Demo',
   },
   {
