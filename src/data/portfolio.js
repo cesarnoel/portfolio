@@ -261,7 +261,7 @@ export const projects = [
       'Designed and built Cruise Crews landing page and Good Vibes/Nice Dreams product pages',
       'Custom HTML/CSS/Liquid integration for product filters, countdown timers, trust badges',
     ],
-    tags: ['Shopify', 'Liquid', 'HTML5', 'CSS3', 'JavaScript', 'Graphic Design', 'E-commerce'],
+    tags: ['Shopify', 'HTML5', 'CSS3', 'JavaScript', 'Graphic Design', 'E-commerce'],
     links: { live: 'https://cheechandchong.com' },
     cta: 'View Project'
   }
